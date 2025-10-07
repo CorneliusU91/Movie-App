@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetChill</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="CSS/output.css">
+</head>
+<body class="flex flex-col items-center min-h-screen px-4 bg-gray-950 text-white transition duration-500" id="body">
+
+  <!-- HEADER -->
+  <header class="flex justify-between items-center w-full max-w-6xl py-6">
+    <h1 id="appTitle" class="text-4xl md:text-5xl font-bold text-pink-500 drop-shadow-lg text-center w-full">
+      NetChill 🍿
+    </h1>
+
+    <!-- TOGGLE BUTTON -->
+    <button 
+      id="themeToggle" 
+      class="absolute top-6 right-6 text-sm bg-gray-800 text-pink-400 border border-pink-500 px-3 py-2 rounded-full glow"
+    >
+      ☀️ Light Mode
+    </button>
+  </header>
+
+  <!-- SEARCH BAR -->
+  <div class="w-full max-w-md mb-8 mt-2">
+    <input 
+      id="searchInput"
+      type="text"
+      placeholder="Search for movies..."
+      class="w-full rounded-full px-5 py-3 bg-gray-900 text-gray-300 placeholder-gray-500 border border-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-400"
+    />
+  </div>
+
+  <!-- MOVIE GRID -->
+  <main id="movieGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 w-full max-w-6xl pb-10">
+    <!-- Movie cards load here dynamically -->
+  </main>
+
+  <script src="CSS/SCRIPT/main.js"></script>
+
+</body>
+</html>
